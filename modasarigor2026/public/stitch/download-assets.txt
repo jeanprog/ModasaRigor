@@ -1,0 +1,10 @@
+Opcional: guarde PNGs localmente (public/stitch) para não depender da CDN.
+PowerShell, a partir da pasta do projeto:
+
+curl.exe -L -o public/stitch/agendamento.png "<URL do screenshot Agendamento>"
+curl.exe -L -o public/stitch/inicio.png "<URL do screenshot Início>"
+curl.exe -L -o public/stitch/nossa-historia.png "<URL Nossa História>"
+curl.exe -L -o public/stitch/colecoes.png "<URL Coleções>"
+
+As URLs públicas também estão em src/shared/data/site.mock.ts (campo remote).
+O site tenta /stitch/*.png primeiro e faz fallback para essas URLs.

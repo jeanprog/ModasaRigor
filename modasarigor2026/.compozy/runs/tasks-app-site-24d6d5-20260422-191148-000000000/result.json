@@ -1,0 +1,26 @@
+{
+  "run_id": "tasks-app-site-24d6d5-20260422-191148-000000000",
+  "mode": "prd-tasks",
+  "status": "succeeded",
+  "ide": "cursor-agent",
+  "model": "",
+  "output_format": "text",
+  "artifacts_dir": "C:\\Users\\jean.youdata\\Desktop\\Site Modas a Rigor\\modasarigor2026\\.compozy\\runs\\tasks-app-site-24d6d5-20260422-191148-000000000",
+  "run_meta_path": "C:\\Users\\jean.youdata\\Desktop\\Site Modas a Rigor\\modasarigor2026\\.compozy\\runs\\tasks-app-site-24d6d5-20260422-191148-000000000\\run.json",
+  "result_path": "C:\\Users\\jean.youdata\\Desktop\\Site Modas a Rigor\\modasarigor2026\\.compozy\\runs\\tasks-app-site-24d6d5-20260422-191148-000000000\\result.json",
+  "usage": {},
+  "jobs": [
+    {
+      "safe_name": "task_01-c05bd2",
+      "code_files": [
+        "task_01"
+      ],
+      "status": "succeeded",
+      "exit_code": 0,
+      "prompt_path": "C:\\Users\\jean.youdata\\Desktop\\Site Modas a Rigor\\modasarigor2026\\.compozy\\runs\\tasks-app-site-24d6d5-20260422-191148-000000000\\jobs\\task_01-c05bd2.prompt.md",
+      "stdout_log_path": "C:\\Users\\jean.youdata\\Desktop\\Site Modas a Rigor\\modasarigor2026\\.compozy\\runs\\tasks-app-site-24d6d5-20260422-191148-000000000\\jobs\\task_01-c05bd2.out.log",
+      "stderr_log_path": "C:\\Users\\jean.youdata\\Desktop\\Site Modas a Rigor\\modasarigor2026\\.compozy\\runs\\tasks-app-site-24d6d5-20260422-191148-000000000\\jobs\\task_01-c05bd2.err.log",
+      "usage": {}
+    }
+  ]
+}
